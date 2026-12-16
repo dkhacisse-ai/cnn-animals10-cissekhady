@@ -1,0 +1,2 @@
+experience,optimiseur,lr,batch_size,parametres,meilleure_epoque,val_f1,duree_min
+A2,Adam,0.001,32,391466,10,0.6284121659208503,20.726742549737295

@@ -1,0 +1,16 @@
+              precision    recall  f1-score   support
+
+       Chien      0.953     0.974     0.963       730
+      Cheval      0.945     0.913     0.929       393
+    Éléphant      0.976     0.931     0.953       217
+    Papillon      0.984     0.962     0.973       317
+       Poule      0.981     0.978     0.980       465
+        Chat      0.939     0.980     0.959       250
+       Vache      0.914     0.907     0.910       280
+      Mouton      0.895     0.934     0.914       273
+    Araignée      0.982     0.990     0.986       723
+    Écureuil      0.981     0.939     0.960       279
+
+    accuracy                          0.958      3927
+   macro avg      0.955     0.951     0.953      3927
+weighted avg      0.959     0.958     0.958      3927

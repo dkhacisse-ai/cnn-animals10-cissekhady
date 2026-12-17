@@ -9,9 +9,9 @@ Google Colab, GPU Tesla T4, Python 3.13.18. Versions : voir requirements.txt.
 
 ## Données
 Animals-10 (Kaggle, alessiocorrado99/animals10), téléchargé avec KaggleHub le 12/12/2026.
-Version : À COMPLÉTER. 26 179 images, un dossier par classe (raw-img/).
+Version : Version 2 (614,35 Mo). 26 179 images, un dossier par classe (raw-img/).
 Aucune image illisible, aucun doublon exact, aucune exclusion.
-Quelques étiquettes fausses observées (conservées).
+Étiquettes fausses observées et conservées : un chien classé « Écureuil », un rhinocéros classé « Éléphant », des chevaux classés « Vache ».
 
 ## Protocole
 Split stratifié 70/15/15, graine 42 (artifacts/split.csv). Images 224x224,

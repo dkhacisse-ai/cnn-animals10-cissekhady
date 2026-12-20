@@ -51,4 +51,4 @@ Une seule graine, un learning rate par optimiseur. Répéter les essais, entraî
 le CNN plus longtemps, faire du fine-tuning, nettoyer les étiquettes.
 
 ## Vidéo
-Lien : À COMPLÉTER
+Lien : https://app.visla.us/clip/1584388938720674293
